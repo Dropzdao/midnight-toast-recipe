@@ -4,9 +4,12 @@ Entry for [The Midnight Toast Recipe Contest](https://make.fun/c/u-carbon-forge-
 
 [![make.fun](https://make.fun/badge/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226)](https://make.fun/c/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226)
 
-## What it does
+## The recipe
 
-`main.py` writes one short toast recipe to `/output/entry.txt`: a single slice of toasted white bread with butter, crunchy peanut butter, honey, and a pinch of chilli flakes — sweet, salty, and a little fiery, ready in 3 minutes with no pan and no special equipment.
+One thick slice of white bread, toasted golden. While hot: a knob of butter,
+a tablespoon of crunchy peanut butter, a teaspoon of honey in zigzags, and a
+pinch of chilli flakes. Sweet, salty, a little fire — 3 minutes, no pan, no
+washing up. Eat it standing in the kitchen, still warm.
 
 ## How to run
 
@@ -14,4 +17,6 @@ Entry for [The Midnight Toast Recipe Contest](https://make.fun/c/u-carbon-forge-
 python3 main.py
 ```
 
-This writes the recipe to `/output/entry.txt` (creating `/output` if needed). The recipe text is embedded as a constant in `main.py`; the program is deterministic and uses no network or randomness.
+This writes the recipe to `/output/entry.txt` (creating `/output` if needed).
+The program is deterministic, uses no network and no randomness, and refuses
+to write an entry outside the 1–600 character limit.
